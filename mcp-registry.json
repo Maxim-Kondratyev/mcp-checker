@@ -1,0 +1,186 @@
+{
+  "_meta": {
+    "description": "Curated MCP server registry for AWS Senior TAM/SA roles",
+    "source": "https://awslabs.github.io/mcp/servers",
+    "last_updated": "2026-03-27",
+    "maintained_by": "maxmax"
+  },
+  "servers": {
+    "aws-knowledge-mcp-server": {
+      "description": "Secure, auditable AWS operations with API access, documentation, Agent SOPs, and CloudTrail logging",
+      "category": "core",
+      "install_method": "uvx_proxy",
+      "command_template": "{uvx_path} mcp-proxy --transport streamablehttp https://knowledge-mcp.global.api.aws",
+      "recommended": true,
+      "status": "active"
+    },
+    "awslabs.aws-documentation-mcp-server": {
+      "description": "Get latest AWS docs, code samples, and other official content",
+      "category": "documentation",
+      "install_method": "uvx",
+      "package": "awslabs.aws-documentation-mcp-server@latest",
+      "recommended": true,
+      "status": "active"
+    },
+    "awslabs.aws-pricing-mcp-server": {
+      "description": "Pre-deployment cost estimation and optimization",
+      "category": "cost",
+      "install_method": "uvx",
+      "package": "awslabs.aws-pricing-mcp-server@latest",
+      "recommended": true,
+      "status": "active"
+    },
+    "awslabs.cost-explorer-mcp-server": {
+      "description": "Detailed cost analysis and reporting",
+      "category": "cost",
+      "install_method": "uvx",
+      "package": "awslabs.cost-explorer-mcp-server@latest",
+      "recommended": true,
+      "status": "active"
+    },
+    "awslabs.billing-cost-management-mcp-server": {
+      "description": "AWS Billing and Cost Management",
+      "category": "cost",
+      "install_method": "uvx",
+      "package": "awslabs.billing-cost-management-mcp-server@latest",
+      "recommended": false,
+      "status": "active"
+    },
+    "awslabs.cloudwatch-mcp-server": {
+      "description": "Metrics, Alarms, and Logs analysis and operational troubleshooting",
+      "category": "observability",
+      "install_method": "uvx",
+      "package": "awslabs.cloudwatch-mcp-server@latest",
+      "recommended": true,
+      "status": "active"
+    },
+    "awslabs.well-architected-security-mcp-server": {
+      "description": "Assess AWS environments against the Well-Architected Framework Security Pillar",
+      "category": "security",
+      "install_method": "uvx",
+      "package": "awslabs.well-architected-security-mcp-server@latest",
+      "recommended": true,
+      "status": "active"
+    },
+    "awslabs.aws-support-mcp-server": {
+      "description": "Help users create and manage AWS Support cases",
+      "category": "support",
+      "install_method": "uvx",
+      "package": "awslabs.aws-support-mcp-server@latest",
+      "recommended": true,
+      "status": "active"
+    },
+    "awslabs.bedrock-kb-retrieval-mcp-server": {
+      "description": "Query enterprise knowledge bases with citation support",
+      "category": "ai",
+      "install_method": "uvx",
+      "package": "awslabs.bedrock-kb-retrieval-mcp-server@latest",
+      "recommended": false,
+      "status": "active"
+    },
+    "awslabs.cloudformation-mcp-server": {
+      "description": "Direct CloudFormation resource management via Cloud Control API",
+      "category": "infrastructure",
+      "install_method": "uvx",
+      "package": "awslabs.cloudformation-mcp-server@latest",
+      "recommended": false,
+      "status": "active"
+    },
+    "awslabs.cdk-mcp-server": {
+      "description": "AWS CDK development with security compliance",
+      "category": "infrastructure",
+      "install_method": "uvx",
+      "package": "awslabs.cdk-mcp-server@latest",
+      "recommended": false,
+      "status": "active"
+    },
+    "awslabs.lambda-mcp-server": {
+      "description": "Execute Lambda functions as AI tools for private resource access",
+      "category": "compute",
+      "install_method": "uvx",
+      "package": "awslabs.lambda-mcp-server@latest",
+      "recommended": false,
+      "status": "active"
+    },
+    "awslabs.iam-mcp-server": {
+      "description": "Comprehensive IAM user, role, group, and policy management with security best practices",
+      "category": "security",
+      "install_method": "uvx",
+      "package": "awslabs.iam-mcp-server@latest",
+      "recommended": true,
+      "status": "active"
+    },
+    "awslabs.cloudtrail-mcp-server": {
+      "description": "AWS API Activity, User or Resource analysis using CloudTrail Logs",
+      "category": "security",
+      "install_method": "uvx",
+      "package": "awslabs.cloudtrail-mcp-server@latest",
+      "recommended": true,
+      "status": "active"
+    },
+    "awslabs.xray-mcp-server": {
+      "description": "Application monitoring and performance insights",
+      "category": "observability",
+      "install_method": "uvx",
+      "package": "awslabs.xray-mcp-server@latest",
+      "recommended": false,
+      "status": "active"
+    },
+    "awslabs.dynamodb-mcp-server": {
+      "description": "Complete DynamoDB operations and table management",
+      "category": "database",
+      "install_method": "uvx",
+      "package": "awslabs.dynamodb-mcp-server@latest",
+      "recommended": false,
+      "status": "active"
+    },
+    "awslabs.s3-tables-mcp-server": {
+      "description": "Manage, query, and ingest S3-based tables with SQL, CSV-to-table conversion, and metadata discovery",
+      "category": "storage",
+      "install_method": "uvx",
+      "package": "awslabs.s3-tables-mcp-server@latest",
+      "recommended": false,
+      "status": "active"
+    },
+    "awslabs.eks-mcp-server": {
+      "description": "Kubernetes cluster management and application deployment",
+      "category": "containers",
+      "install_method": "uvx",
+      "package": "awslabs.eks-mcp-server@latest",
+      "recommended": false,
+      "status": "active"
+    },
+    "awslabs.ecs-mcp-server": {
+      "description": "Container orchestration and ECS application deployment",
+      "category": "containers",
+      "install_method": "uvx",
+      "package": "awslabs.ecs-mcp-server@latest",
+      "recommended": false,
+      "status": "active"
+    },
+    "awslabs.stepfunctions-mcp-server": {
+      "description": "Execute complex workflows and business processes",
+      "category": "integration",
+      "install_method": "uvx",
+      "package": "awslabs.stepfunctions-mcp-server@latest",
+      "recommended": false,
+      "status": "active"
+    },
+    "awslabs.msk-mcp-server": {
+      "description": "Manage, monitor, and optimize Amazon MSK clusters with best practices",
+      "category": "streaming",
+      "install_method": "uvx",
+      "package": "awslabs.msk-mcp-server@latest",
+      "recommended": false,
+      "status": "active"
+    },
+    "awslabs.redshift-mcp-server": {
+      "description": "Discover, explore, and query Amazon Redshift clusters and serverless workgroups",
+      "category": "analytics",
+      "install_method": "uvx",
+      "package": "awslabs.redshift-mcp-server@latest",
+      "recommended": false,
+      "status": "active"
+    }
+  }
+}
