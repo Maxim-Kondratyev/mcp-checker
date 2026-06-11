@@ -6,7 +6,7 @@ Daily health check and discovery tool for AWS MCP servers. Compares your local `
 
 ```bash
 # 1. Clone the repo
-git clone git@gitlab.com:maxmax/mcp-checker.git
+git clone https://github.com/Maxim-Kondratyev/mcp-checker.git
 cd mcp-checker
 
 # 2. Make the script executable
